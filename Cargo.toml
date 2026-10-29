@@ -3,7 +3,7 @@ name = "async-injector"
 version = "0.20.0"
 authors = ["John-John Tedro <udoprog@tedro.se>"]
 edition = "2018"
-rust-version = "1.71"
+rust-version = "1.85"
 description = "Reactive dependency injection for Rust."
 documentation = "https://docs.rs/async-injector"
 readme = "README.md"
@@ -16,7 +16,7 @@ categories = ["asynchronous"]
 [dependencies]
 async-injector-derive = { version = "=0.20.0", path = "async-injector-derive" }
 
-hashbrown = { version = "0.16.0", default-features = false, features = ["default-hasher"] }
+hashbrown = { version = "0.17.1", default-features = false, features = ["default-hasher"] }
 serde = { version = "1.0.160", default-features = false, features = ["derive"] }
 serde-hashkey = "0.4.5"
 tokio = { version = "1.27.0", default-features = false, features = ["sync", "macros"] }
