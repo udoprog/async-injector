@@ -22,7 +22,7 @@ async fn main() -> Result<(), Box<dyn Error>> {
         async move {
             let mut interval = time::interval(Duration::from_secs(1));
 
-            for i in 0u32.. {
+            for i in 0u32..=u32::MAX {
                 interval.tick().await;
                 injector.update_key(&one, i).await;
             }
@@ -36,7 +36,7 @@ async fn main() -> Result<(), Box<dyn Error>> {
         async move {
             let mut interval = time::interval(Duration::from_secs(1));
 
-            for i in 0u32.. {
+            for i in 0u32..=u32::MAX {
                 interval.tick().await;
                 injector.update_key(&two, i * 2).await;
             }
