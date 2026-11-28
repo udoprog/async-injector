@@ -223,10 +223,9 @@
 //!
 //! [`OxidizeBot`]: https://github.com/udoprog/OxidizeBot
 //! [cannot be hashed]: https://internals.rust-lang.org/t/f32-f64-should-implement-hash/5436
-//! [`Provider`]: https://docs.rs/async-injector/latest/async_injector/derive.Provider.html
+//! [`Provider`]: Provider
 //! [`serde`]: https://serde.rs
-//! [`Stream`]: https://docs.rs/futures-core/0/futures_core/stream/trait.Stream.html
-//! [`String`]: https://doc.rust-lang.org/std/string/struct.String.html
+//! [`String`]: String
 
 #![deny(missing_docs)]
 
@@ -358,7 +357,7 @@ pub mod derive {
 /// }
 /// ```
 ///
-/// [Key]: https://docs.rs/async-injector/0/async_injector/struct.Key.html
+/// [Key]: Key
 #[doc(inline)]
 pub use async_injector_derive::Provider;
 
