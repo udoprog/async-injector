@@ -7,7 +7,6 @@ rust-version = "1.85"
 description = "Reactive dependency injection for Rust."
 documentation = "https://docs.rs/async-injector"
 readme = "README.md"
-homepage = "https://github.com/udoprog/async-injector"
 repository = "https://github.com/udoprog/async-injector"
 license = "MIT OR Apache-2.0"
 keywords = ["async", "di"]

@@ -9,7 +9,6 @@ A derive to help construct dependent values in async-injector.
 """
 documentation = "https://docs.rs/async-injector"
 readme = "README.md"
-homepage = "https://github.com/udoprog/async-injector"
 repository = "https://github.com/udoprog/async-injector"
 license = "MIT OR Apache-2.0"
 keywords = ["async", "di"]
