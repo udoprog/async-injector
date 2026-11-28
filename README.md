@@ -221,9 +221,10 @@ async fn greeter(injector: Injector) -> Result<(), Box<dyn std::error::Error>> {
 
 [`OxidizeBot`]: https://github.com/udoprog/OxidizeBot
 [cannot be hashed]: https://internals.rust-lang.org/t/f32-f64-should-implement-hash/5436
-[`Injector`]: https://docs.rs/async-injector/0/async_injector/struct.Injector.html
-[`Key`]: https://docs.rs/async-injector/0/async_injector/struct.Key.html
-[`Provider`]: https://docs.rs/async-injector/0/async_injector/derive.Provider.html
+[`Provider`]: https://docs.rs/async-injector/latest/async_injector/derive.Provider.html
 [`serde`]: https://serde.rs
 [`Stream`]: https://docs.rs/futures-core/0/futures_core/stream/trait.Stream.html
 [`String`]: https://doc.rust-lang.org/std/string/struct.String.html
+
+[`Injector`]: https://docs.rs/async-injector/0.20.0/async_injector/struct.Injector.html
+[`Key`]: https://docs.rs/async-injector/0.20.0/async_injector/struct.Key.html
