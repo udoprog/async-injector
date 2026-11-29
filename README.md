@@ -21,7 +21,7 @@ Add `async-injector` to your `Cargo.toml`.
 
 ```toml
 [dependencies]
-async-injector = "0.20.0"
+async-injector = "0.20.1"
 ```
 
 <br>
