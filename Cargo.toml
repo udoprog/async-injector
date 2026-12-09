@@ -17,7 +17,7 @@ async-injector-derive = { version = "=0.20.1", path = "async-injector-derive" }
 
 hashbrown = { version = "0.17.1", default-features = false, features = ["default-hasher"] }
 serde = { version = "1.0.160", default-features = false, features = ["derive"] }
-serde-hashkey = "0.4.5"
+serde-hashkey = "0.5.1"
 tokio = { version = "1.27.0", default-features = false, features = ["sync", "macros"] }
 
 [dev-dependencies]
